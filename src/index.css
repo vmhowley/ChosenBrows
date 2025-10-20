@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #6A7260; /* Emerald 500 */
+    --color-primary-dark: #059669; /* Emerald 600 */
+    --color-secondary: #14B8A6; /* Teal 500 */
+    --color-secondary-dark: #0D9488; /* Teal 600 */
+    --color-third: #06B6D4; /* Cyan 500 */
+    --color-background: #FFFFFF; /* White */
+    --color-text: #374151; /* Gray 700 */
+    --color-accent: #FBBF24; /* Amber 400 */ 
+
+}
