@@ -13,9 +13,9 @@ export default function Navigation() {
           {/* <div className="flex items-center">
             <span className="text-2xl font-bold bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">Chosen Brows</span>
           </div> */}
-          <div className="flex items-center">
-            <img src={Logo} alt="Chosen Brows Logo" className="w-90 relative -top-2 " />
-          </div>
+          <Link to={'/'} className="flex items-center h-20 ">
+            <img src={Logo} alt="Chosen Brows Logo" className="w-90 object-cover h-10 relative -top-2 " />
+          </Link>
           <div className="hidden md:flex items-center space-x-8">
             <Link  to={'/products'} className="text-gray-700 hover:text-emerald-600 transition-colors duration-200">
               Productos
